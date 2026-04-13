@@ -1,10 +1,11 @@
 {
-  "name": "typescript-express-skelly",
+  "name": "demo-app-architecture",
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "start": " tsc && DEBUG=typescript-express-skelly:* node ./dist",
-    "dev": "nodemon --watch src -e ts,js --exec 'npm run start'"
+    "build": "tsc && vite build",
+    "start": "NODE_ENV=production node ./dist/index.js",
+    "dev": "NODE_ENV=development nodemon --watch src --watch client --ext ts,tsx,html --exec \"tsx src/index.ts\""
   },
   "dependencies": {
     "cookie-parser": "~1.4.4",
@@ -13,7 +14,9 @@
     "dotenv": "^16.4.5",
     "express": "~4.16.1",
     "http-errors": "~1.6.3",
-    "morgan": "~1.9.1"
+    "morgan": "~1.9.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
   },
   "devDependencies": {
     "@types/cookie-parser": "^1.4.7",
@@ -22,7 +25,12 @@
     "@types/express": "^5.0.0",
     "@types/morgan": "^1.9.9",
     "@types/node": "^22.8.6",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
     "nodemon": "^3.1.7",
-    "typescript": "^5.6.3"
+    "tsx": "^4.21.0",
+    "typescript": "^5.6.3",
+    "vite": "^8.0.8"
   }
 }
