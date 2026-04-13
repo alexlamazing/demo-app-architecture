@@ -84,7 +84,7 @@ export function Greeting() {
           </div>
         </div>
         <button type="submit" disabled={loading} style={{ cursor: "pointer" }}>
-          {loading ? "Loading…" : "Submit"}
+          {loading ? "Loading…" : "問候"}
         </button>
       </form>
 
