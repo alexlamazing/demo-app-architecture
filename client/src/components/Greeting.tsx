@@ -90,7 +90,8 @@ export function Greeting() {
 
       <div style={{ marginTop: "20px", border: "1px solid #ccc", padding: "10px" }}>
         {error && <p role="alert">{error}</p>}
-        {message && !error && <p>{message}</p>}
+        {!message && !error && <p>✨</p>}
+        {message && !error && <p>✨ {message}</p>}
       </div>
       
     </section>
