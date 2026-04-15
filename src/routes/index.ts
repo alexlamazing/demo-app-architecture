@@ -8,9 +8,9 @@ router.get("/health", (_req, res) => {
 });
 
 const greetings: Record<string, (name: string) => string> = {
-  en: (name: string) => `Hello, ${name}! Welcome to Hong Kong.`,
-  es: (name: string) => `¡Hola, ${name}! Bienvenidos a Hong Kong.`,
-  fr: (name: string) => `Bonjour, ${name}! Bienvenue à Hong Kong.`,
+  en: (name: string) => `Hello, ${name}! Welcome to Tokyo.`,
+  es: (name: string) => `¡Hola, ${name}! Bienvenidos a Tokyo.`,
+  fr: (name: string) => `Bonjour, ${name}! Bienvenue à Tokyo.`,
   zhHk: (name: string) => `${name}聽我講，一齊企硬 唔take嘢`,
 };
 
