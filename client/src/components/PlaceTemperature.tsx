@@ -19,7 +19,12 @@ export function PlaceTemperature({ place = "沙田" }: PlaceTemperatureProps) {
     setLoading(true);
     setError(null);
 
-    fetch(`/api/temperature?${params.toString()}`)
+    fetch(`/api/temperature?${params.toString()}`, {
+        method: "GET",
+        headers: {
+          "Accept": "application/json",
+        },
+      })
       .then(async (res) => {
         const data = (await res.json()) as TemperatureOk | TemperatureErr;
         if (!res.ok) {

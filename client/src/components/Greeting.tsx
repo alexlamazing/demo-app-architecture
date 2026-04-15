@@ -35,7 +35,12 @@ export function Greeting() {
 
     setLoading(true);
     try {
-      const res = await fetch(`/api/greet?${params.toString()}`);
+      const res = await fetch(`/api/greet?${params.toString()}`, {
+        method: "GET",
+        headers: {
+          "Accept": "application/json",
+        },
+      });
       const data = (await res.json()) as GreetOk | GreetErr;
       if (!res.ok) {
         const msg =
